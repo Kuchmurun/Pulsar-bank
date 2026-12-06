@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: pulsar-db
+    environment:
+      POSTGRES_DB: pulsar
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: 1234lxwyi
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    restart: no
+
+volumes:
+  pgdata:
+
